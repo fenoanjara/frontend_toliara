@@ -1,0 +1,7 @@
+/* stylelint-disable-next-line at-rule-no-unknown */
+@import "tailwindcss";
+
+@theme {
+  --color-univ-blue: #1e3a8a;
+  --color-univ-blue-light: #3b82f6;
+}
